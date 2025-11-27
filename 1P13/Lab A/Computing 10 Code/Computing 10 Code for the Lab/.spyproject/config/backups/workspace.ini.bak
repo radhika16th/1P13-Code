@@ -1,0 +1,12 @@
+[workspace]
+restore_data_on_startup = True
+save_data_on_exit = True
+save_history = True
+save_non_project_files = False
+project_type = 'empty-project-type'
+recent_files = ['01_PreLab_q03.py', '02_PreLab_q10.py', '03_Activity1.py', '04_Demo1.py', '05_Activity2.py', '06_Activity3.py', '07_Workout_q05.py', '08_Workout_q13.py', 'numbers.txt', 'digits.txt', 'digits_rescaled.txt', '..\\..\\..\\WordP13.py', '..\\..\\..\\A3_Grading\\solution.py', '..\\..\\..\\A3_Grading\\grading.py', '..\\..\\..\\A3_Grading\\small.txt', '..\\..\\..\\A3_Grading\\sixletters.txt', '..\\..\\..\\chane79_ComputingAssignment3.py', '..\\..\\..\\A3_Grading\\brankj_ComputingAssignment3.py', '..\\..\\..\\cvitkoj_ComputingAssignment3.py']
+
+[main]
+version = 0.2.0
+recent_files = []
+

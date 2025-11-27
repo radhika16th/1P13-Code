@@ -1,0 +1,12 @@
+[workspace]
+restore_data_on_startup = True
+save_data_on_exit = True
+save_history = True
+save_non_project_files = False
+project_type = 'empty-project-type'
+recent_files = ['01_PreLab_q13.py', '02_Activity1.py', '03_Activity2.py', '04_Activity3.py', '05_Workout_q03.py', '06_Workout_q04.py', '07_Workout_q16.py', '08_Workout_q20.py']
+
+[main]
+version = 0.2.0
+recent_files = []
+
